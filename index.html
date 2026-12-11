@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassandra Lohaus | Art Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">Cassandra Lohaus</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#2d">2D Art</a>
+        <a href="#3d">3D Art</a>
+        <a href="#commissions">Commissions</a>
+        <a href="#requests">Requests</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">DIGITAL ARTIST</p>
+        <h1>Anime-Style<br>Artwork</h1>
+        <p>
+            Welcome to my art portfolio! Explore my illustrations,
+            character designs, 3D models, and creative projects.
+        </p>
+        <a href="#2d" class="main-button">Explore My Artwork</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="carousel">
+            <div class="slides">
+                <img src="images/car.png" alt="Featured artwork">
+                <img src="images/1gbhnjmk.png" alt="Digital character illustration">
+                <img src="images/islafig.png" alt="3D character sculpture">
+                <img src="images/daifig.png" alt="Other design">
+            </div>
+
+            <button class="carousel-btn prev"
+                    onclick="moveSlide(-1)">&#10094;</button>
+
+            <button class="carousel-btn next"
+                    onclick="moveSlide(1)">&#10095;</button>
+        </div>
+
+        <div class="carousel-dots">
+            <span onclick="goToSlide(0)"></span>
+            <span onclick="goToSlide(1)"></span>
+            <span onclick="goToSlide(2)"></span>
+            <span onclick="goToSlide(3)"></span>
+        </div>
+    </div>
+</section>
+
+<!-- 2D ART GALLERY -->
+<section class="gallery-section" id="2d">
+
+    <div class="section-heading">
+        <p class="eyebrow">ILLUSTRATION & DESIGN</p>
+        <h2>2D Artwork</h2>
+        <p>A collection of my digital illustrations and character designs.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="art-card">
+            <img src="images/Pan Dah.png" alt="Art Fight Illustration">
+            <div class="art-info">
+                <h3>Art Fight Illustration</h3>
+                <p>Digital Illustration · 2026</p>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <img src="images/liura.png" alt="Art Fight Illustration">
+            <div class="art-info">
+                <h3>Art Fight Illustration</h3>
+                <p>Digital Illustration · 2026</p>
+            </div>
+        </div>        
+
+        <div class="art-card">
+            <img src="images/juhj.png" alt="Fan-art illustration">
+            <div class="art-info">
+                <h3>Touhou Fan-art</h3>
+                <p>Digital Illustration · 2024</p>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <img src="images/candyy.png" alt="Original character">
+            <div class="art-info">
+                <h3>Original Character</h3>
+                <p>Digital Illustration · 2025</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/april woods.png" alt="Character illustration">
+            <div class="art-info">
+                <h3>Art Fight Illustration</h3>
+                <p>Digital Illustration · 2025</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/bodddiiiil.png" alt="Character illustration">
+            <div class="art-info">
+                <h3>Original Character</h3>
+                <p>Digital Illustration · 2026</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/dai.png" alt="Character illustration">
+            <div class="art-info">
+                <h3>Character Concept</h3>
+                <p>Character Design · 2024</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/Gwaawaawa but better.png" alt="Character illustration">
+            <div class="art-info">
+                <h3>Original Character</h3>
+                <p>Digital Sketch · 2024</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/fox.png" alt="Fox Character Design">
+            <div class="art-info">
+                <h3>Original Character</h3>
+                <p>Character Design · 2026</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/junii.png" alt="Character illustration">
+            <div class="art-info">
+                <h3>Original Character</h3>
+                <p>Digital Illustration · 2026</p>
+            </div>
+        </div>
+
+                <div class="art-card">
+            <img src="images/qui.png" alt="Art Fight Illustration">
+            <div class="art-info">
+                <h3>Yearbook Illustration</h3>
+                <p>Digital Illustration · 2023</p>
+            </div>
+        </div>
+                <div class="art-card">
+                    <img src="images/splat oc.png" alt="Art Fight Illustration">
+                    <div class="art-info">
+                        <h3>Original Character</h3>
+                        <p>Character Design · 2025</p>
+                    </div>
+                </div>
+
+
+    </div>
+</section>
+
+<!-- 3D ART GALLERY -->
+<section class="gallery-section alternate" id="3d">
+
+    <div class="section-heading">
+        <p class="eyebrow">MODELING & SCULPTING</p>
+        <h2>3D Artwork</h2>
+        <p>Exploring the world of 3D modeling, sculpting, and figurine design.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="art-card">
+            <img src="images/vamp.png" alt="3D anime figurine">
+            <div class="art-info">
+                <h3>Anime Figurines</h3>
+                <p>*AI placeholder</p>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <img src="images/dianfig.png" alt="3D character model">
+            <div class="art-info">
+                <h3>Character Modeling</h3>
+                <p>*AI placeholder</p>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <img src="images/afig.png" alt="3D environment render">
+            <div class="art-info">
+                <h3>Creative Projects</h3>
+                <p>*AI placeholder</p>
+            </div>
+        </div>
+        
+
+    </div>
+</section>
+
+<!-- COMMISSIONS -->
+<section id="commissions">
+
+    <div class="section-heading">
+        <p class="eyebrow">WORK WITH ME</p>
+        <h2>Commissions</h2>
+        <p>Explore my commission options and pricing.</p>
+    </div>
+
+    <div class="commission-prices">
+
+        <!-- 2D SKETCH COMMISSIONS -->
+        <div class="commission-category">
+            <h3>01. Sketch Commissions</h3>
+            <p class="category-description">
+                Simple character sketches colored or uncolored.
+            </p>
+
+            <div class="commission-grid">
+
+                <div class="commission-item">
+                    <img src="images/wiwie.png"
+                         alt="Sketch headshot example">
+                    <h4>Headshot</h4>
+                    <p class="commission-price">$2</p>
+                </div>
+
+                <div class="commission-item">
+                    <img src="images/heyitsmeitsverity.png"
+                         alt="Sketch half body example">
+                    <h4>Half Body</h4>
+                    <p class="commission-price">$3</p>
+                </div>
+
+                <div class="commission-item">
+                    <img src="images/mermaaayy.png"
+                         alt="Sketch full body example">
+                    <h4>Full Body</h4>
+                    <p class="commission-price">$4</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 2D RENDERED COMMISSIONS -->
+        <div class="commission-category">
+            <h3>02. Rendered Commissions</h3>
+            <p class="category-description">
+                Fully colored and rendered character illustrations.
+            </p>
+
+            <div class="commission-grid">
+
+                <div class="commission-item">
+                    <img src="images/1gbhnjmk.png"
+                         alt="Rendered headshot example">
+                    <h4>Headshot</h4>
+                    <p class="commission-price">$10</p>
+                </div>
+
+                <div class="commission-item">
+                    <img src="images/i am a normal touhou fan.png"
+                         alt="Rendered half body example">
+                    <h4>Half Body</h4>
+                    <p class="commission-price">$15</p>
+                </div>
+
+                <div class="commission-item">
+                    <img src="images/yiae baozhai.png"
+                         alt="Rendered full body example">
+                    <h4>Full Body</h4>
+                    <p class="commission-price">$20</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 2D CHARACTER REFERENCE -->
+        <div class="commission-category reference-category">
+            <h3>03. Character Design</h3>
+
+            <div class="reference-item">
+                <img src="images/Carina Ref.png"
+                     alt="Full character reference sheet example">
+
+                <div class="reference-info">
+                    <h4>Full Character Reference Sheet</h4>
+                    <p class="commission-price">$50</p>
+                    <p>
+                        A complete character reference sheet
+                        showcasing your character's design.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D COMMISSIONS -->
+        <div class="commission-3d-section">
+
+            <div class="commission-subheading">
+                <p class="eyebrow">3D MODELING & FIGURE PRODUCTION</p>
+                <h3>3D Commissions</h3>
+                <p>
+                    Choose a digital model, an unpainted garage kit, or a
+                    fully painted figure. Each option is available in three
+                    levels of sculpt and base detail.
+                </p>
+                <p>
+                *All 3D renderings are AI placeholders
+                </p>
+            </div>
+
+            <!-- DIGITAL MODEL FILE -->
+            <div class="commission-category">
+                <h4 class="commission-format-title">
+                    01. Digital Model File
+                </h4>
+
+                <p class="category-description">
+                    A digital 3D model file of your character, delivered
+                    digitally. No physical print is included.
+                </p>
+
+                <div class="commission-grid">
+
+                    <div class="commission-item">
+                        <img src="images/Screenshot 2026-12-10 211514.png"
+                             alt="Digital 3D model bust commission example">
+                        <h4>Bust</h4>
+                        <p class="commission-price">$100</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/Prototype and Painted Fox-Eared Figures-grey.png"
+                             alt="Digital full-body model with a simple base">
+                        <h4>Full Body · Simple Base</h4>
+                        <p class="commission-price">$200+</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/Monochrome Fox Spirit Shrine Statue.png"
+                             alt="Digital full-body model with a detailed base">
+                        <h4>Full Body · Detailed Base</h4>
+                        <p class="commission-price">$250+</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- UNPAINTED PHYSICAL PRINT -->
+            <div class="commission-category">
+                <h4 class="commission-format-title">
+                    02. Unpainted Physical Print
+                </h4>
+
+                <p class="category-description">
+                    A 3D-printed garage kit, supplied unpainted and ready
+                    for assembly, preparation, and painting.
+                </p>
+
+                <div class="commission-grid">
+
+                    <div class="commission-item">
+                        <img src="images/Three Fantasy Figures in a Cozy Hobby Workshop.png"
+                             alt="Unpainted printed bust garage kit example">
+                        <h4>Bust</h4>
+                        <p class="commission-price">$150</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/plainbase-garage.png"
+                             alt="Unpainted full-body print with a simple base">
+                        <h4>Full Body · Simple Base</h4>
+                        <p class="commission-price">$250+</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/detailbase-garage.png"
+                             alt="Unpainted full-body print with a detailed base">
+                        <h4>Full Body · Detailed Base</h4>
+                        <p class="commission-price">$300+</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FULLY PAINTED FIGURE -->
+            <div class="commission-category">
+                <h4 class="commission-format-title">
+                    03. Fully Painted Figure
+                </h4>
+
+                <p class="category-description">
+                    A finished physical figure, printed and hand-painted.
+                    Final pricing depends on sculpt, paintwork, and base detail.
+                </p>
+
+                <div class="commission-grid">
+
+                    <div class="commission-item">
+                        <img src="images/Serene Icy Kitsune Figurine Bust.png"
+                             alt="Fully painted 3D figure bust example">
+                        <h4>Bust</h4>
+                        <p class="commission-price">$300</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/Icy Kitsune Spirit Figurine.png"
+                             alt="Fully painted full-body figure with a simple base">
+                        <h4>Full Body · Simple Base</h4>
+                        <p class="commission-price">$450+</p>
+                    </div>
+
+                    <div class="commission-item">
+                        <img src="images/Prototype and Painted Fox-Eared Figures.png"
+                             alt="Fully painted full-body figure with a detailed base">
+                        <h4>Full Body · Detailed Base</h4>
+                        <p class="commission-price">$700+</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 3D COMMISSION NOTES -->
+            <div class="additional-fees three-d-notes">
+                <h3>3D Commission Notes</h3>
+                <p class="fee-note">
+                    3D commission quotes may vary depending on character
+                    complexity, model dimensions, print size, material use,
+                    number of parts, base design, and painting detail.
+                    Physical print and painted-figure quotes can be confirmed
+                    after the project specifications are discussed.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- 2D ADDITIONAL CHARGES -->
+        <div class="additional-fees">
+            <h3>2D Additional Charges</h3>
+
+            <div class="fee-row">
+                <span>Backgrounds</span>
+                <strong>+$10 and up</strong>
+            </div>
+
+            <div class="fee-row">
+                <span>Additional Characters</span>
+                <strong>Custom pricing</strong>
+            </div>
+
+            <p class="fee-note">
+                Background pricing depends on complexity.
+                Additional character pricing depends on whether
+                the character is a headshot, half body, or full body.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COMMISSION REQUEST FORM -->
+<section class="request-section" id="requests">
+
+    <div class="section-heading">
+        <p class="eyebrow">LET'S CREATE SOMETHING</p>
+        <h2>Commission Inquiry</h2>
+        <p>
+            Tell me about your project! Select the type of commission
+            you're interested in to see the relevant options.
+        </p>
+    </div>
+
+    <form class="request-form"
+          action="mailto:cassielohaus@gmail.com"
+          method="post"
+          enctype="text/plain">
+
+        <!-- STEP 1: CONTACT INFORMATION -->
+        <div class="form-step">
+            <div class="form-step-heading">
+                <span class="step-number">01</span>
+                <div>
+                    <h3>Contact Information</h3>
+                    <p>How can I get in touch with you?</p>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="Name"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="Email"
+                           placeholder="Enter your email" required>
+                </div>
+            </div>
+        </div>
+
+        <!-- STEP 2: COMMISSION DETAILS -->
+        <div class="form-step">
+            <div class="form-step-heading">
+                <span class="step-number">02</span>
+                <div>
+                    <h3>Commission Details</h3>
+                    <p>Choose the type of work you're interested in.</p>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="commission-type">Commission Category *</label>
+                <select id="commission-type" name="Commission Category" required>
+                    <option value="">Select a category</option>
+                    <option value="2D Commission">2D Commission</option>
+                    <option value="3D Commission">3D Commission</option>
+                    <option value="Art Trade">Art Trade</option>
+                    <option value="Art Request">Art Request</option>
+                </select>
+            </div>
+
+            <!-- 2D OPTIONS -->
+            <div id="two-d-options" class="conditional-options" hidden>
+
+                <h4>2D Commission Options</h4>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="two-d-style">Commission Style *</label>
+                        <select id="two-d-style" name="2D Style">
+                            <option value="">Select a style</option>
+                            <option value="Sketch">Sketch</option>
+                            <option value="Rendered Illustration">Rendered Illustration</option>
+                            <option value="Character Reference Sheet">Character Reference Sheet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field" id="two-d-size-field">
+                        <label for="two-d-size">Illustration Size *</label>
+                        <select id="two-d-size" name="2D Illustration Size">
+                            <option value="">Select a size</option>
+                            <option value="Headshot">Headshot</option>
+                            <option value="Half Body">Half Body</option>
+                            <option value="Full Body">Full Body</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="form-hint">
+                    Character reference sheets are quoted separately
+                    from headshot, half-body, and full-body illustrations.
+                </p>
+            </div>
+
+            <!-- 3D OPTIONS -->
+            <div id="three-d-options" class="conditional-options" hidden>
+
+                <h4>3D Commission Options</h4>
+
+                <div class="form-field">
+                    <label for="three-d-delivery">Delivery Type *</label>
+                    <select id="three-d-delivery" name="3D Delivery Type">
+                        <option value="">Select a delivery type</option>
+                        <option value="Digital Model File">Digital Model File</option>
+                        <option value="Unpainted Physical Print">Unpainted Physical Print / Garage Kit</option>
+                        <option value="Fully Painted Figure">Fully Painted Figure</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="three-d-format">Figure Format *</label>
+                    <select id="three-d-format" name="3D Figure Format">
+                        <option value="">Select a figure format</option>
+                        <option value="Bust">Bust</option>
+                        <option value="Full Body - Simple Circular Base">
+                            Full Body — Simple Circular Base
+                        </option>
+                        <option value="Full Body - Detailed Base">
+                            Full Body — Detailed Base
+                        </option>
+                    </select>
+                </div>
+
+                <div class="price-preview" aria-live="polite">
+                    <span class="price-preview-label">Estimated starting price</span>
+                    <strong id="price-preview">Select your options to see pricing</strong>
+                    <p>
+                        Prices are starting estimates. Final quotes may
+                        vary depending on sculpting, dimensions, printing,
+                        materials, and finishing details.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- STEP 3: PROJECT INFORMATION -->
+        <div class="form-step">
+            <div class="form-step-heading">
+                <span class="step-number">03</span>
+                <div>
+                    <h3>Project Information</h3>
+                    <p>Tell me more about your idea.</p>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="description">Project Description *</label>
+                <textarea id="description" name="Project Description"
+                          rows="5"
+                          placeholder="Describe your character, design, pose, colors, or overall idea..."
+                          required></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="references">Reference Images or Links</label>
+                <textarea id="references" name="References"
+                          rows="3"
+                          placeholder="Paste links to reference images, character sheets, or inspiration here..."></textarea>
+                <p class="form-hint">
+
+                    You can include links to image hosting sites or cloud storage.
+                    Make sure the links can be viewed.
+
+                </p>
+            </div>
+
+                <div class="form-field">
+                    <label for="deadline">Preferred Deadline</label>
+                    <select id="deadline" name="Preferred Deadline">
+                        <option value="">No specific deadline</option>
+                        <option>Within 2 weeks</option>
+                        <option>Within 1 month</option>
+                        <option>Within 2–3 months</option>
+                        <option>Flexible</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUBMISSION -->
+        <div class="form-submit">
+            <p>
+                Submitting this form is an inquiry, not a confirmed
+                commission. I'll review your request and discuss the
+                final quote and timeline with you.
+            </p>
+
+            <button type="submit" class="main-button">
+                Submit Commission Inquiry
+            </button>
+
+            <span class="required-note">* Required fields</span>
+        </div>
+
+    </form>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Behind the Artwork</h2>
+        <p>
+            Hello! I'm an artist passionate about character design,
+            digital illustration, 3D modeling, and bringing
+            imaginative ideas to life.
+        </p>
+        <p>
+            Thank you for visiting my portfolio!
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Cassandra Lohaus</h3>
+    <p>Creating one artwork at a time.</p>
+</footer>
+
+<!-- CAROUSEL JAVASCRIPT -->
+<script>
+let currentSlide = 0;
+
+const slides = document.querySelector(".slides");
+const images = document.querySelectorAll(".slides img");
+const dots = document.querySelectorAll(".carousel-dots span");
+
+function showSlide(index) {
+
+    if (index >= images.length) {
+        currentSlide = 0;
+    } else if (index < 0) {
+        currentSlide = images.length - 1;
+    } else {
+        currentSlide = index;
+    }
+
+    slides.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    dots[currentSlide].classList.add("active");
+}
+
+function moveSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+function goToSlide(index) {
+    showSlide(index);
+}
+
+// Automatically change images every 5 seconds
+setInterval(() => {
+    moveSlide(1);
+}, 5000);
+
+// Display first image
+showSlide(0);
+</script>
+
+
+<!-- IMAGE LIGHTBOX -->
+<div id="image-lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close image">&times;</button>
+    <img id="lightbox-image" src="" alt="Enlarged artwork">
+</div>
+
+<script>
+// IMAGE LIGHTBOX FUNCTIONALITY
+
+const lightbox = document.getElementById("image-lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+const closeButton = document.querySelector(".lightbox-close");
+
+// Make all 2D and 3D gallery images clickable
+document.querySelectorAll(".gallery .art-card img").forEach(image => {
+
+    image.addEventListener("click", () => {
+        lightboxImage.src = image.src;
+        lightboxImage.alt = image.alt;
+
+        lightbox.classList.add("active");
+    });
+
+});
+
+// Close using the X button
+closeButton.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+});
+
+// Close when clicking outside the image
+lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+        lightbox.classList.remove("active");
+    }
+});
+
+// Close using Escape
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        lightbox.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>
